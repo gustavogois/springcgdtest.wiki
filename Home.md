@@ -1,9 +1,23 @@
 # Apresentação sobre Automação de Teste na CGD
 
-1. Criação do Projeto Spring
+## Criação do Projeto Spring
 
 - Visualizar pom, external libraries
 - Context Text já criado pelo Spring
     - Executar e verificar como o resultado é exibido no IJ
 
-2. [Mostrar pela primeira vez um teste com JUnit](https://github.com/gustavogois/springcgdtest/issues/1)
+## [Mostrar pela primeira vez um teste com JUnit](https://github.com/gustavogois/springcgdtest/issues/1)
+
+## Testes, Continuous Integration e Continuous Deployment
+
+Continuous integration (CI) é uma prática de desenvolvimento onde os desenvolvedores integram código em um repositório compartilhado diversas vezes, diariamente. Builds são automaticamente geradas a cada commit, permitindo que as equipes detectem problemas antecipadamente.
+
+Uma das práticas de CI, por Martin Fowler: "Sua build deve ser auto testável".
+
+Continuous Deployment (CD):
+- Automaticamente são realizadas implantações, após todos os testes de CI terem sido executados. Com CD, mudanças são automaticamente levadas a produção.
+    - Ocorre a cada commit
+    - Idealmente 100% automatizada
+    - Pode incluir uma staging area onde testes de automação adicionais são executados
+    - Comumente confundida com CD
+- Requer um alto grau de automação em teste e deployment!
