@@ -21,3 +21,7 @@ Continuous Deployment (CD):
     - Pode incluir uma staging area onde testes de automação adicionais são executados
     - Comumente confundida com CD
 - Requer um alto grau de automação em teste e deployment!
+
+## TDD
+
+### Referência: TDD By Example, Kent Beck
