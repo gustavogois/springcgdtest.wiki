@@ -25,3 +25,7 @@ Continuous Deployment (CD):
 ## TDD
 
 ### Referência: TDD By Example, Kent Beck
+
+### Exemplo: Calculadora que aceite valores em euro e em real (1 real = 0,22 euro)
+
+1. €5 * 2 = €10
