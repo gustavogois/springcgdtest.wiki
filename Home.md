@@ -46,3 +46,12 @@ public class MoneyTest {
 - Resolva (apenas!) os problemas de compilação
 - Execute o teste. Ele falhará.
 - Faça o teste passar com o menor esforço!
+- Refatore (não precisa preocupar-se agora... A refatoração pode vir aos poucos)
+
+2. Organize uma to-do list
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount"
+- Euro side effects?
+- Money Rounding?
