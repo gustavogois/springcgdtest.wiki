@@ -55,3 +55,9 @@ public class MoneyTest {
 - private "amount"
 - Euro side effects?
 - Money Rounding?
+
+3. [Euro side effects](https://github.com/gustavogois/springcgdtest/issues/3)
+
+- Crie uma outra multiplicação e analise o resultado. Qual o problema?
+
+- O problema é que o objeto Euro é mutável. Torne-o imutável. 
