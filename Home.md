@@ -26,6 +26,23 @@ Continuous Deployment (CD):
 
 ### Referência: TDD By Example, Kent Beck
 
-### Exemplo: Calculadora que aceite valores em euro e em real (1 real = 0,22 euro)
+### [Exemplo: Calculadora que aceite valores em euro e em real (1 real = 0,22 euro)](https://github.com/gustavogois/springcgdtest/issues/2)
 
 1. €5 * 2 = €10
+
+- Crie a classe de teste: 
+
+```
+public class MoneyTest {
+    @Test
+    void multiplicationTest() {
+        Euro cinco = new Euro(5);
+        cinco.times(2);
+        assertEquals(10, cinco.amount);
+    }
+}
+```
+
+- Resolva (apenas!) os problemas de compilação
+- Execute o teste. Ele falhará.
+- Faça o teste passar com o menor esforço!
