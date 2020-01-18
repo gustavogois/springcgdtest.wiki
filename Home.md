@@ -77,3 +77,11 @@ public class MoneyTest {
 - Money Rounding?
 - Equal (DONE)
 
+5. [Privacy amount](https://github.com/gustavogois/springcgdtest/issues/5)
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount" (DONE)
+- Euro side effects? (DONE)
+- Money Rounding?
+- Equal (DONE)
