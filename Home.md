@@ -98,6 +98,8 @@ public class MoneyTest {
 
 7. [Commom times](https://github.com/gustavogois/springcgdtest/issues/7)
 
+Vamos criar uma classe Money, que será super classe para as demais moedas, e levar o método comum para lá
+
 - €5 * 2 = €10 (DONE)
 - €5 + 10 R$ = €7,2
 - private "amount" (DONE)
