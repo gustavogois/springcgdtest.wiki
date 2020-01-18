@@ -61,3 +61,19 @@ public class MoneyTest {
 - Crie uma outra multiplicação e analise o resultado. Qual o problema?
 
 - O problema é que o objeto Euro é mutável. Torne-o imutável. 
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount"
+- Euro side effects? (DONE)
+- Money Rounding?
+
+4. [Equal](https://github.com/gustavogois/springcgdtest/issues/4)
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount"
+- Euro side effects? (DONE)
+- Money Rounding?
+- Equal (DONE)
+
