@@ -95,3 +95,16 @@ public class MoneyTest {
 - Money Rounding?
 - Equal (DONE)
 - Operações em Real (DONE)
+
+7. [Commom times](https://github.com/gustavogois/springcgdtest/issues/7)
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount" (DONE)
+- Euro side effects? (DONE)
+- Money Rounding?
+- Equal (DONE)
+- Operações em Real (DONE)
+- Euro/Real Duplicação
+- Common Equals
+- Commom times
