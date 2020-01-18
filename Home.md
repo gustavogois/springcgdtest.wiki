@@ -126,3 +126,4 @@ Vamos criar uma classe Money, que será super classe para as demais moedas, e le
 - Common Equals (DONE)
 - Commom times 
 - Comparar Euro com Real (DONE)
+- Currency
