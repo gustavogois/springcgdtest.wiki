@@ -96,7 +96,7 @@ public class MoneyTest {
 - Equal (DONE)
 - Operações em Real (DONE)
 
-7. [Commom times](https://github.com/gustavogois/springcgdtest/issues/7)
+7. [Commom equals](https://github.com/gustavogois/springcgdtest/issues/7)
 
 Vamos criar uma classe Money, que será super classe para as demais moedas, e levar o método comum para lá
 
@@ -108,5 +108,21 @@ Vamos criar uma classe Money, que será super classe para as demais moedas, e le
 - Equal (DONE)
 - Operações em Real (DONE)
 - Euro/Real Duplicação
-- Common Equals
-- Commom times
+- Common Equals (DONE)
+- Commom times 
+
+8. [Compare Euro com Real](https://github.com/gustavogois/springcgdtest/issues/8)
+
+Vamos criar uma classe Money, que será super classe para as demais moedas, e levar o método comum para lá
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount" (DONE)
+- Euro side effects? (DONE)
+- Money Rounding?
+- Equal (DONE)
+- Operações em Real (DONE)
+- Euro/Real Duplicação
+- Common Equals (DONE)
+- Commom times 
+- Comparar Euro com Real (DONE)
