@@ -85,3 +85,13 @@ public class MoneyTest {
 - Euro side effects? (DONE)
 - Money Rounding?
 - Equal (DONE)
+
+6. [Operações em Real](https://github.com/gustavogois/springcgdtest/issues/6)
+
+- €5 * 2 = €10 (DONE)
+- €5 + 10 R$ = €7,2
+- private "amount" (DONE)
+- Euro side effects? (DONE)
+- Money Rounding?
+- Equal (DONE)
+- Operações em Real (DONE)
