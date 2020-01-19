@@ -185,3 +185,18 @@ Vamos criar uma classe Money, que será super classe para as demais moedas, e le
 - Commom times (DONE)
 - Comparar Euro com Real (DONE)
 - Currency (DONE)
+
+12. [€10 + R$20 = €14 - com taxa de 0.2](https://github.com/gustavogois/springcgdtest/issues/12)
+
+- €5 * 2 = €10 (DONE)
+- €10 + R$20 = €14 - com taxa de 0.2 (DONE)
+- private "amount" (DONE)
+- Euro side effects? (DONE)
+- Money Rounding?
+- Equal (DONE)
+- Operações em Real (DONE)
+- Euro/Real Duplicação (REDONE)
+- Common Equals (DONE)
+- Commom times (DONE)
+- Comparar Euro com Real (DONE)
+- Currency (DONE)
